@@ -1,0 +1,21 @@
+{
+  "name": "strict-supervisor",
+  "version": "0.1.0+codex.20260923092315",
+  "description": "独立监督、证据核查、返工复查；继承当前 Codex 模型设置。",
+  "author": {
+    "name": "Strict Supervisor"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "严格监督",
+    "shortDescription": "独立检查遗漏和细节，修复后再验收。",
+    "longDescription": "执行与监督分别由 Codex Agent 承担，继承当前任务模型设置。保存版本化产物、证据、问题与复查记录，限定轮数完成审查闭环。主动调用，无常驻后台。",
+    "developerName": "Strict Supervisor",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "用严格监督完成这项任务，检查遗漏、细节和证据。",
+      "用严格监督审查这份产物，先只检查，不修改原稿。"
+    ]
+  }
+}
